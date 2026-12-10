@@ -1,11 +1,11 @@
 {
-  "version": "0.1.9",
+  "version": "0.1.10",
   "notes": "Clearer navigation, setup recovery, schedule controls and automatic account refresh.",
-  "pubDate": "2026-12-09T18:34:21.205Z",
+  "pubDate": "2026-12-10T09:33:08.965Z",
   "assets": {
     "windows-x86_64": {
-      "url": "https://github.com/meharsulaiman/stayaway-releases/releases/download/v0.1.9/Stayaway_0.1.9_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVaeFhRMmRPaStCeGFMYjdRNHgxRDFsS2wzb1IwbUlxalpTN21WaTQwZHhLMlBPYmJjdDc2SnBvelNDZ3c5OUtYL3RLUHJIdGkwRmNoaTlvVTZ5Mllnd01oY3haMFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQxMDk5CWZpbGU6U3RheWF3YXlfMC4xLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45Cm16d1htQVZWZENkR0p1YVZMcng0ZCtRRDI4aytFWHM0MFYvb3ZaQUM4Y29UWXFEK1dLS2lEdEVUeFlwK2t0RXU2TTRyT0pKbklUVWUzU3RNd2ZuOUR3PT0K"
+      "url": "https://github.com/meharsulaiman/stayaway-releases/releases/download/v0.1.10/Stayaway_0.1.10_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVaeFhRMmRPaTlQVytWbGpMTXNQZU9Edk5jdHh0eUdJZnpuTFQ0RDFnY3VHZzVkMEZLYldTN3JLRFBjb1pybis0cjN1NGROK2ROaC9mU05rSGRsU2RJRnNPLzFFYmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk0NzI3CWZpbGU6U3RheWF3YXlfMC4xLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTAKckpFeGZYZVZRZXRqNHI4S0JqeE9HOGZpdjZ1QXc2dDNKQStRWnJlaVpBYjlROXV6VHRZZmFWeHk4RU5tMjdVaVRRKzhRWW5QcVFnZFB5d3gwNlN5Q1E9PQo="
     }
   }
 }
